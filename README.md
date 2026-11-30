@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://www.pixiv.net/artworks/146228221"><img src="assets/sagiri-banner.svg" alt="和泉紗霧 插畫 by 乃ヶ爲" width="100%"></a>
+
+<sub>插畫：<a href="https://www.pixiv.net/artworks/146228221">乃ヶ爲「和泉 紗霧」</a>（pixiv）· <a href="CREDITS.md">版權聲明</a></sub>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -29,9 +33,7 @@ GitHub 帳號 `kyokusakin`，X 帳號 [@Badwolf_TW](https://x.com/Badwolf_TW)。
 
 常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
 
-頁面的主題是和泉紗霧（Izumi Sagiri）：銀白長髮、粉紅蝴蝶結、藍色眼眸，與深綠連帽外套的配色，加上那扇「開かずの間」，以及用來聯絡的 ドンドン。
-
-整頁沒有任何角色圖像，只用顏色與小物件來呈現。
+頁面的主題是和泉紗霧（Izumi Sagiri）：銀白長髮、粉紅蝴蝶結、藍色眼眸，與綠色連帽外套的配色，加上那扇「開かずの間」，以及用來聯絡的 ドンドン。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -127,5 +129,7 @@ Fork（非本人作品）：<a href="https://github.com/kyokusakin/Serein">Serei
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
   <img src="assets/footer-light.svg" alt="開かずの間" width="100%">
 </picture>
+
+<sub>角色與插畫的著作權屬於各自的權利人，詳見 <a href="CREDITS.md">CREDITS.md</a>。</sub>
 
 </div>
