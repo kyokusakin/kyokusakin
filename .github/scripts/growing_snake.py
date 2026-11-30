@@ -1,7 +1,9 @@
 import json
 import os
+import random
 import sys
 import urllib.request
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -11,6 +13,8 @@ CELL = 16
 DOT = 12
 STEP_MS = 100
 START_LENGTH = 4
+SEARCH_ROUNDS = 300
+SEARCH_WORK = 600_000
 
 LEVELS = {
     "NONE": 0,
@@ -34,6 +38,7 @@ query($login: String!) {
 
 Cell = tuple[int, int]
 Grid = list[list[int | None]]
+MOVES: tuple[Cell, ...] = ((1, 0), (0, 1), (0, -1), (-1, 0))
 
 
 @dataclass(frozen=True)
@@ -89,6 +94,203 @@ def fetch_calendar(login: str, token: str) -> Grid:
     return grid
 
 
+def inside(cell: Cell, width: int) -> bool:
+    col, row = cell
+    return -1 <= col <= width and -2 <= row <= ROWS + 1
+
+
+def way_out(cell: Cell, width: int) -> tuple[int, Cell]:
+    # The snake enters and leaves the picture through the top, left or right edge;
+    # the progress bar runs along the bottom edge.
+    col, row = cell
+    return min((row + 3, (0, -1)), (col + 2, (-1, 0)), (width + 1 - col, (1, 0)))
+
+
+def two_opt(order: list[int], cost: list[list[int]]) -> bool:
+    improved = False
+    for i in range(len(order) - 2):
+        for j in range(i + 2, len(order) if i else len(order) - 1):
+            a, b, c, d = order[i], order[i + 1], order[j], order[(j + 1) % len(order)]
+            if cost[a][c] + cost[b][d] < cost[a][b] + cost[c][d]:
+                order[i + 1 : j + 1] = order[j:i:-1]
+                improved = True
+    return improved
+
+
+def or_opt(order: list[int], cost: list[list[int]]) -> bool:
+    improved = False
+    for size in (1, 2, 3):
+        for i in range(1, len(order) - size + 1):
+            piece = order[i : i + size]
+            before, after = order[i - 1], order[(i + size) % len(order)]
+            saved = cost[before][piece[0]] + cost[piece[-1]][after] - cost[before][after]
+            rest = order[:i] + order[i + size :]
+            best: tuple[int, int, list[int]] | None = None
+            for j in range(len(rest)):
+                p, q = rest[j], rest[(j + 1) % len(rest)]
+                for part in (piece, piece[::-1]):
+                    delta = cost[p][part[0]] + cost[part[-1]][q] - cost[p][q] - saved
+                    if delta < 0 and (best is None or delta < best[0]):
+                        best = (delta, j, part)
+            if best:
+                order[:] = rest[: best[1] + 1] + best[2] + rest[best[1] + 1 :]
+                improved = True
+    return improved
+
+
+def tours(food: list[Cell], width: int) -> Iterator[list[Cell]]:
+    # Node 0 is the outside of the picture: every tour starts and ends off screen.
+    # Tours of equal length can differ in how often the body blocks the head.
+    if not food:
+        return
+    nodes = len(food) + 1
+    cost = [[0] * nodes for _ in range(nodes)]
+    for a in range(1, nodes):
+        cost[0][a] = cost[a][0] = way_out(food[a - 1], width)[0]
+        for b in range(a + 1, nodes):
+            (x0, y0), (x1, y1) = food[a - 1], food[b - 1]
+            cost[a][b] = cost[b][a] = abs(x0 - x1) + abs(y0 - y1)
+
+    def improve(order: list[int]) -> list[int]:
+        while two_opt(order, cost) | or_opt(order, cost):
+            pass
+        return order
+
+    def total(order: list[int]) -> int:
+        return sum(cost[a][b] for a, b in zip(order, order[1:] + order[:1]))
+
+    best = [0]
+    left = set(range(1, nodes))
+    while left:
+        here = best[-1]
+        best.append(min(left, key=lambda node: (cost[here][node], node)))
+        left.remove(best[-1])
+    best = improve(best)
+    seen = {tuple(best)}
+    yield [food[node - 1] for node in best[1:]]
+    rng = random.Random(0)
+    for _ in range(min(SEARCH_ROUNDS, SEARCH_WORK // nodes**2) if nodes > 3 else 0):
+        i, j, k = sorted(rng.sample(range(1, nodes), 3))
+        order = improve(best[:i] + best[j:k] + best[i:j] + best[k:])
+        if total(order) <= total(best):
+            best = order
+            if tuple(order) not in seen:
+                seen.add(tuple(order))
+                yield [food[node - 1] for node in order[1:]]
+
+
+def behind(cell: Cell, move: Cell, then: Cell) -> bool:
+    dx, dy = then[0] - cell[0], then[1] - cell[1]
+    return (dx, dy) != (0, 0) and dx * move[1] == dy * move[0] and dx * move[0] + dy * move[1] < 0
+
+
+def route(
+    path: list[Cell],
+    last: dict[Cell, int],
+    length: int,
+    width: int,
+    is_goal: Callable[[Cell], bool],
+    then: Cell | None,
+) -> list[Cell] | None:
+    # The head never enters a cell held by the body, nor the cell the tail is leaving
+    # on the same step. A snake cannot turn back on itself, so among the shortest routes
+    # the head should not arrive facing away from the next stop; fewer turns break ties.
+    now, head = len(path) - 1, path[-1]
+    origin = (head, (head[0] - path[-2][0], head[1] - path[-2][1]))
+    level = {head: 0}
+    best: dict[tuple[Cell, Cell], tuple[int, tuple[Cell, Cell] | None]] = {origin: (0, None)}
+    frontier = [origin]
+    depth = 0
+    while frontier:
+        depth += 1
+        reached: dict[tuple[Cell, Cell], tuple[int, tuple[Cell, Cell] | None]] = {}
+        for state in frontier:
+            (col, row), facing = state
+            for move in MOVES:
+                cell = (col + move[0], row + move[1])
+                if cell not in level:
+                    if not is_goal(cell):
+                        visited = last.get(cell)
+                        if not inside(cell, width) or (visited is not None and now + depth - visited <= length):
+                            continue
+                    level[cell] = depth
+                if level[cell] != depth:
+                    continue
+                score = best[state][0] + (move != facing)
+                if (cell, move) not in reached or score < reached[(cell, move)][0]:
+                    reached[(cell, move)] = (score, state)
+        best.update(reached)
+        goals = [state for state in reached if is_goal(state[0])]
+        if goals:
+            state: tuple[Cell, Cell] | None = min(
+                goals, key=lambda key: (then is not None and behind(key[0], key[1], then), reached[key][0])
+            )
+            steps = []
+            while state and state != origin:
+                steps.append(state[0])
+                state = best[state][1]
+            return steps[::-1]
+        frontier = list(reached)
+    return None
+
+
+def edge(cell: Cell, width: int, ahead: int = 0) -> Cell:
+    distance, (dx, dy) = way_out(cell, width)
+    return (cell[0] + dx * (distance + ahead), cell[1] + dy * (distance + ahead))
+
+
+def follow(order: list[Cell], width: int) -> Run | None:
+    def gone(cell: Cell) -> bool:
+        return not inside(cell, width) and cell[1] <= ROWS + 1
+
+    path = [edge(order[0], width, ahead) for ahead in reversed(range(START_LENGTH))]
+    last: dict[Cell, int] = {}
+    left = list(order)
+    food = set(order)
+    eaten: dict[Cell, int] = {}
+    grown: list[int] = []
+    while left:
+        # The next stop is the first day left on the tour that the head can reach
+        # without shutting itself in: after eating it, a way off screen must remain.
+        for index, target in enumerate(left):
+            then = left[index + 1] if index + 1 < len(left) else edge(target, width)
+            steps = route(path, last, START_LENGTH + len(grown), width, lambda cell: cell == target, then)
+            if steps is None:
+                continue
+            trial, seen = path[:], dict(last)
+            for cell in steps:
+                trial.append(cell)
+                seen[cell] = len(trial) - 1
+                if cell in food:
+                    break
+            if route(trial, seen, START_LENGTH + len(grown) + 1, width, gone, None) is not None:
+                path, last = trial, seen
+                left.remove(path[-1])
+                food.remove(path[-1])
+                eaten[path[-1]] = len(path) - 1
+                # The snake grows one segment for every day with contributions it eats.
+                grown.append(len(path) - 1)
+                break
+        else:
+            return None
+    length = START_LENGTH + len(grown)
+    steps = route(path, last, length, width, gone, None)
+    if steps is None:
+        return None
+    path.extend(steps)
+    (x0, y0), (x1, y1) = path[-2], path[-1]
+    path.extend((x1 + (x1 - x0) * i, y1 + (y1 - y0) * i) for i in range(1, length))
+    return Run(path, START_LENGTH - 1, eaten, grown)
+
+
+def plan_run(grid: Grid) -> Run:
+    width = len(grid)
+    food = [(col, row) for col, column in enumerate(grid) for row, level in enumerate(column) if level]
+    runs = [run for order in tours(food, width) for run in (follow(order, width), follow(order[::-1], width)) if run]
+    # The column sweep never meets its own body, so it is always a valid run.
+    return min([*runs, sweep(grid)], key=lambda run: run.end)
+
+
 def plan_rows(grid: Grid) -> list[int]:
     # The head only moves right and crosses each week in one vertical run, so it
     # never re-enters a cell and can never run into its own body.
@@ -123,7 +325,7 @@ def plan_rows(grid: Grid) -> list[int]:
     return rows
 
 
-def plan_run(grid: Grid) -> Run:
+def sweep(grid: Grid) -> Run:
     rows = plan_rows(grid)
     path: list[Cell] = [(x, rows[0]) for x in range(-(START_LENGTH + 1), 0)]
     for col, (enter, leave) in enumerate(zip(rows, rows[1:])):
