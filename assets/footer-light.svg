@@ -62,11 +62,11 @@
 <g transform="translate(1000,40) scale(0.8)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
 <g transform="translate(1100,150) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
 <g transform="translate(150,170) scale(0.5)"><use class="tw d" href="#sp" fill="#A9A3BD"/></g>
-<g transform="translate(300,128)"><g class="pu"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(-8)">ドン</text></g></g>
-<g transform="translate(300,128)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
-<g transform="translate(900,128)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(8)">ドン</text></g></g>
-<g transform="translate(900,128) scale(-1,1)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
-<g transform="translate(600,9)">
+<g transform="translate(300,136)"><g class="pu"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(-8)">ドン</text></g></g>
+<g transform="translate(300,136)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<g transform="translate(900,136)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(8)">ドン</text></g></g>
+<g transform="translate(900,136) scale(-1,1)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<g transform="translate(600,17)">
 <path d="M-24,0 C-20,12 -10,24 0,36 C10,24 20,12 24,0" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
 <path d="M0,50 V78" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
 <g transform="translate(0,28) scale(.38)"><g class="fl"><use href="#bow"/></g></g>
@@ -75,8 +75,7 @@
 <circle cx="-128" cy="115" r="3.2" fill="#E26D97"/><circle cx="128" cy="115" r="3.2" fill="#E26D97"/>
 <text class="t" x="0" y="127" text-anchor="middle" font-size="38" font-weight="700" fill="#24213A">開かずの間</text>
 </g>
-<text class="t" x="600" y="198" text-anchor="middle" font-size="34" font-weight="600" fill="#24213A">請輕敲兩下，我會聽見。</text>
-<rect x="100" y="214" width="1000" height="66" rx="16" fill="#2F4A3A" stroke="#1F3328" stroke-width="2"/>
-<text class="t" x="600" y="257" text-anchor="middle" font-size="28" fill="#E9E6EF">感謝來訪  ·  Thanks for visiting  ·  @Badwolf_TW</text>
+<rect x="100" y="200" width="1000" height="66" rx="16" fill="#2F4A3A" stroke="#1F3328" stroke-width="2"/>
+<text class="t" x="600" y="243" text-anchor="middle" font-size="28" fill="#E9E6EF">感謝來訪  ·  Thanks for visiting  ·  @Badwolf_TW</text>
 </g>
 </svg>

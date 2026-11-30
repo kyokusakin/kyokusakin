@@ -101,8 +101,7 @@
 <ellipse cx="22" cy="10" rx="56" ry="8" fill="none" stroke="#F59EBB" stroke-width="2" class="knock" style="animation-delay:.5s"/>
 <text class="t thud" x="-10" y="0" font-size="40" font-weight="800" letter-spacing="2" fill="#F59EBB" style="animation-delay:.5s">ドン</text>
 </g>
-<text class="t" x="64" y="124" font-size="42" font-weight="700" fill="#FFFFFF">感謝來訪</text>
-<text class="t" x="64" y="170" font-size="30" fill="#D9D5E6">請輕敲兩下，我會聽見。</text>
+<text class="t" x="64" y="150" font-size="42" font-weight="700" fill="#FFFFFF">感謝來訪</text>
 <text class="t" x="1136" y="124" text-anchor="end" font-size="34" font-weight="600" fill="#F59EBB">Thanks for visiting</text>
 <text class="t" x="1136" y="166" text-anchor="end" font-size="24" letter-spacing="1" fill="#C9C5D6">@Badwolf_TW</text>
 </g>
