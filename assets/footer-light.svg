@@ -1,33 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
 <title id="t">開かずの間</title>
-<desc id="d">A door plate hanging from a pink ribbon, with floor-knock marks, clouds and waves</desc>
+<desc id="d">A door plate hanging from a pink ribbon, floor-knock marks, and a drawing-app status bar that says saved</desc>
 <style>
 .t{font-family:'Segoe UI',Helvetica,Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC','Noto Sans CJK TC',sans-serif}
-.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
-.fl2{animation-duration:9s;animation-delay:-3s}
-@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
 .tw{animation:tw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
 .a{animation-delay:-.6s}.b{animation-delay:-1.7s;animation-duration:5.4s}.c{animation-delay:-2.6s;animation-duration:3.6s}.d{animation-delay:-3.4s;animation-duration:6.2s}
 @keyframes tw{0%,100%{opacity:.2;transform:scale(.55)}50%{opacity:1;transform:scale(1)}}
+.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.fl2{animation-duration:9s;animation-delay:-3s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2.5deg)}}
 .dr{animation:dr 28s ease-in-out infinite alternate}
 .dr2{animation-duration:36s;animation-delay:-9s}
 @keyframes dr{from{transform:translateX(-30px)}to{transform:translateX(34px)}}
 .sh{stroke-dasharray:60 900;animation:sh 11s linear infinite}
-.sh2{animation-delay:-5s;animation-duration:13s}
 @keyframes sh{from{stroke-dashoffset:60}to{stroke-dashoffset:-900}}
+.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.pu2{animation-delay:-1.3s}
+@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
 .w1{animation:w400 19s linear infinite}
 .w2{animation:w300 15s linear infinite reverse}
 .w3{animation:w500 23s linear infinite}
 @keyframes w400{to{transform:translateX(-400px)}}
 @keyframes w300{to{transform:translateX(-300px)}}
 @keyframes w500{to{transform:translateX(-500px)}}
-.ul{stroke-dasharray:1;animation:ul 10s ease-in-out infinite}
-@keyframes ul{0%,62%{stroke-dashoffset:0}80%{stroke-dashoffset:-1}80.1%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
-.pen{animation:pen 6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}
-@keyframes pen{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}}
-.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
-.pu2{animation-delay:-1.3s}
-@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
+.st{transform-box:fill-box;transform-origin:center;animation:st 8s ease-out infinite}
+@keyframes st{0%,8%{opacity:0;transform:scale(1.6)}12%{opacity:1;transform:scale(.94)}15%,88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.sh{display:none}}
 </style>
 <defs>
@@ -52,34 +49,43 @@
 <g clip-path="url(#cp)">
 <rect width="1200" height="320" fill="url(#bg)"/>
 <ellipse cx="600" cy="130" rx="560" ry="170" fill="url(#gl)"/>
-<g class="dr" opacity="0.78"><use href="#cl" transform="translate(110,150) scale(1.0)" fill="#FFFFFF"/></g>
-<g class="dr dr2" opacity="0.78"><use href="#cl" transform="translate(900,170) scale(1.1)" fill="#FFFFFF"/></g>
+<g class="dr" opacity="0.78"><use href="#cl" transform="translate(90,120) scale(1.0)" fill="#FFFFFF"/></g>
+<g class="dr dr2" opacity="0.78"><use href="#cl" transform="translate(930,130) scale(1.1)" fill="#FFFFFF"/></g>
 <path d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#9C96B8" stroke-width="1.4" stroke-opacity="0.9"/>
 <path d="M-20,52 C200,14 380,100 600,62 S1000,16 1220,60" fill="none" stroke="#B5B0CC" stroke-width="1" stroke-opacity="0.9"/>
 <path class="sh" d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-<path class="w1" d="M-400,284 q100,-16 200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 L1600,324 L-400,324Z" fill="#D9D4E8" fill-opacity="0.8"/>
-<path class="w2" d="M-300,296 q75,-14 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L1500,324 L-300,324Z" fill="#F8B9CF" fill-opacity="0.7"/>
-<path class="w3" d="M-500,310 q125,-12 250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 L1700,324 L-500,324Z" fill="#FFEAF1" fill-opacity="0.95"/>
-
-<g transform="translate(120,60) scale(0.8)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
-<g transform="translate(300,40) scale(0.5)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
-<g transform="translate(480,70) scale(0.6)"><use class="tw c" href="#sp" fill="#A9A3BD"/></g>
-<g transform="translate(770,52) scale(0.5)"><use class="tw d" href="#sp" fill="#F59EBB"/></g>
-<g transform="translate(930,36) scale(0.8)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
-<g transform="translate(1090,80) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
-<g transform="translate(210,150) scale(0.5)"><use class="tw d" href="#sp" fill="#A9A3BD"/></g>
-<g transform="translate(1010,160) scale(0.5)"><use class="tw c" href="#sp" fill="#F59EBB"/></g>
-<g transform="translate(300,128)"><g class="pu "><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#C4507D" transform="rotate(-8)">ドン</text></g></g><g transform="translate(300,128) scale(1,1)" stroke="#C4507D" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
-<g transform="translate(900,128)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#C4507D" transform="rotate(8)">ドン</text></g></g><g transform="translate(900,128) scale(-1,1)" stroke="#C4507D" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<path class="w1" d="M-400,288 q100,-16 200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 L1600,324 L-400,324Z" fill="#D9D4E8" fill-opacity="0.8"/>
+<path class="w2" d="M-300,300 q75,-14 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L1500,324 L-300,324Z" fill="#F8B9CF" fill-opacity="0.7"/>
+<path class="w3" d="M-500,312 q125,-12 250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 L1700,324 L-500,324Z" fill="#FFEAF1" fill-opacity="0.95"/>
+<g transform="translate(120,40) scale(0.8)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
+<g transform="translate(330,30) scale(0.5)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(470,110) scale(0.6)"><use class="tw c" href="#sp" fill="#A9A3BD"/></g>
+<g transform="translate(770,100) scale(0.5)"><use class="tw d" href="#sp" fill="#F59EBB"/></g>
+<g transform="translate(1000,40) scale(0.8)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
+<g transform="translate(1100,150) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(150,170) scale(0.5)"><use class="tw d" href="#sp" fill="#A9A3BD"/></g>
+<g transform="translate(300,128)"><g class="pu"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(-8)">ドン</text></g></g>
+<g transform="translate(300,128)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<g transform="translate(900,128)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="46" font-weight="800" fill="#B8436F" transform="rotate(8)">ドン</text></g></g>
+<g transform="translate(900,128) scale(-1,1)" stroke="#B8436F" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
 <g transform="translate(600,0)">
-<path d="M-22,0 C-18,30 -10,46 0,72 C10,46 18,30 22,0" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
-<rect x="-150" y="70" width="300" height="76" rx="14" fill="#FFF7FA" stroke="#E26D97" stroke-width="2.5"/>
-<rect x="-142" y="78" width="284" height="60" rx="9" fill="none" stroke="#E26D97" stroke-width="1" stroke-opacity=".5"/>
-<circle cx="-128" cy="108" r="3.2" fill="#E26D97"/><circle cx="128" cy="108" r="3.2" fill="#E26D97"/>
-<text class="t" x="0" y="121" text-anchor="middle" font-size="36" font-weight="700" fill="#24213A">開かずの間</text>
-<g transform="translate(0,66) scale(.5)"><g class="fl fl2"><use href="#bow"/></g></g>
+<path d="M-24,0 C-20,12 -10,24 0,36 C10,24 20,12 24,0" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
+<path d="M0,50 V78" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(0,28) scale(.38)"><g class="fl"><use href="#bow"/></g></g>
+<rect x="-150" y="78" width="300" height="74" rx="14" fill="#FFF7FA" stroke="#E26D97" stroke-width="2.5"/>
+<rect x="-142" y="86" width="284" height="58" rx="9" fill="none" stroke="#E26D97" stroke-width="1" stroke-opacity=".5"/>
+<circle cx="-128" cy="115" r="3.2" fill="#E26D97"/><circle cx="128" cy="115" r="3.2" fill="#E26D97"/>
+<text class="t" x="0" y="127" text-anchor="middle" font-size="38" font-weight="700" fill="#24213A">開かずの間</text>
 </g>
-<text class="t" x="600" y="220" text-anchor="middle" font-size="34" font-weight="600" fill="#24213A">門不會開，不過 ドンドン 兩聲，我就知道你來過了。</text>
-<text class="t" x="600" y="262" text-anchor="middle" font-size="24" fill="#51476A">The door stays shut. Stomp twice on the floor.</text>
+<text class="t" x="600" y="198" text-anchor="middle" font-size="34" font-weight="600" fill="#24213A">門不會開，不過 ドンドン 兩聲，我就知道你來過了。</text>
+<rect x="100" y="214" width="1000" height="66" rx="16" fill="#2F4A3A" stroke="#1F3328" stroke-width="2"/>
+<circle cx="140" cy="247" r="17" fill="none" stroke="#E9E6EF" stroke-width="2.5"/>
+<path d="M132,247 l6,7 l11,-13" fill="none" stroke="#F59EBB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="172" y="258" font-size="31" font-weight="700" fill="#E9E6EF">已儲存</text>
+<text class="t" x="600" y="257" text-anchor="middle" font-size="28" fill="#E9E6EF">Thanks for visiting  ·  @Badwolf_TW</text>
+<g transform="translate(1000,247) rotate(-6)"><g class="st">
+<rect x="-86" y="-24" width="172" height="48" rx="10" fill="none" stroke="#F59EBB" stroke-width="3"/>
+<text class="t" x="0" y="10" text-anchor="middle" font-size="29" font-weight="800" letter-spacing="2" fill="#F59EBB">ドンドン</text>
+</g></g>
 </g>
 </svg>

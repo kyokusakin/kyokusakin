@@ -1,38 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
 <title id="t">開かずの間</title>
-<desc id="d">A door plate hanging from a pink ribbon, with floor-knock marks, clouds and waves</desc>
+<desc id="d">A closed door at night with light under it, a green door plate hanging from a pink ribbon, and floor-knock marks</desc>
 <style>
 .t{font-family:'Segoe UI',Helvetica,Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC','Noto Sans CJK TC',sans-serif}
-.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
-.fl2{animation-duration:9s;animation-delay:-3s}
-@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
 .tw{animation:tw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
 .a{animation-delay:-.6s}.b{animation-delay:-1.7s;animation-duration:5.4s}.c{animation-delay:-2.6s;animation-duration:3.6s}.d{animation-delay:-3.4s;animation-duration:6.2s}
 @keyframes tw{0%,100%{opacity:.2;transform:scale(.55)}50%{opacity:1;transform:scale(1)}}
+.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.fl2{animation-duration:9s;animation-delay:-3s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2.5deg)}}
 .dr{animation:dr 28s ease-in-out infinite alternate}
 .dr2{animation-duration:36s;animation-delay:-9s}
 @keyframes dr{from{transform:translateX(-30px)}to{transform:translateX(34px)}}
 .sh{stroke-dasharray:60 900;animation:sh 11s linear infinite}
-.sh2{animation-delay:-5s;animation-duration:13s}
 @keyframes sh{from{stroke-dashoffset:60}to{stroke-dashoffset:-900}}
+.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.pu2{animation-delay:-1.3s}
+@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
 .w1{animation:w400 19s linear infinite}
 .w2{animation:w300 15s linear infinite reverse}
 .w3{animation:w500 23s linear infinite}
 @keyframes w400{to{transform:translateX(-400px)}}
 @keyframes w300{to{transform:translateX(-300px)}}
 @keyframes w500{to{transform:translateX(-500px)}}
-.ul{stroke-dasharray:1;animation:ul 10s ease-in-out infinite}
-@keyframes ul{0%,62%{stroke-dashoffset:0}80%{stroke-dashoffset:-1}80.1%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
-.pen{animation:pen 6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}
-@keyframes pen{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}}
-.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
-.pu2{animation-delay:-1.3s}
-@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
+.pulse{animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+.sway{transform-origin:600px 30px;animation:sway 7s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.knock{opacity:.45;animation:knock 5.5s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes knock{0%,62%,100%{opacity:0;transform:scale(.6)}66%{opacity:.9;transform:scale(.9)}92%{opacity:0;transform:scale(1.5)}}
+.thud{animation:thud 5.5s ease-out infinite}
+@keyframes thud{0%,60%,100%{opacity:.8}64%{opacity:1}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.sh{display:none}}
 </style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1A2E"/><stop offset="0.55" stop-color="#2A2347"/><stop offset="1" stop-color="#4A2F58"/></linearGradient>
-<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F59EBB" stop-opacity="0.16"/><stop offset="1" stop-color="#F59EBB" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12112A"/><stop offset=".55" stop-color="#1B1A2E"/><stop offset="1" stop-color="#2B2650"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#0C0B1C" stop-opacity="0"/><stop offset="1" stop-color="#0C0B1C" stop-opacity=".55"/></radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2950"/><stop offset="1" stop-color="#1C1A36"/></linearGradient>
+<linearGradient id="lf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A8" stop-opacity=".65"/><stop offset="1" stop-color="#FFE2A8" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8DB7EA" stop-opacity=".26"/><stop offset="1" stop-color="#8DB7EA" stop-opacity="0"/></radialGradient>
 <clipPath id="cp"><rect width="1200" height="320" rx="28"/></clipPath>
 <path id="sp" d="M0,-10 Q1.4,-1.4 10,0 Q1.4,1.4 0,10 Q-1.4,1.4 -10,0 Q-1.4,-1.4 0,-10Z"/>
 <g id="cl"><circle cx="40" cy="44" r="26"/><circle cx="84" cy="28" r="34"/><circle cx="132" cy="40" r="28"/><circle cx="168" cy="48" r="20"/><rect x="14" y="44" width="176" height="26" rx="13"/></g>
@@ -50,36 +56,54 @@
 </g>
 </defs>
 <g clip-path="url(#cp)">
-<rect width="1200" height="320" fill="url(#bg)"/>
-<ellipse cx="600" cy="130" rx="560" ry="170" fill="url(#gl)"/>
-<g class="dr" opacity="0.55"><use href="#cl" transform="translate(110,150) scale(1.0)" fill="#4B4380"/></g>
-<g class="dr dr2" opacity="0.55"><use href="#cl" transform="translate(900,170) scale(1.1)" fill="#4B4380"/></g>
-<path d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#C9C5D6" stroke-width="1.4" stroke-opacity="0.8"/>
-<path d="M-20,52 C200,14 380,100 600,62 S1000,16 1220,60" fill="none" stroke="#E9E6EF" stroke-width="1" stroke-opacity="0.8"/>
-<path class="sh" d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-<path class="w1" d="M-400,284 q100,-16 200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 L1600,324 L-400,324Z" fill="#2F2A58" fill-opacity="0.85"/>
-<path class="w2" d="M-300,296 q75,-14 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L1500,324 L-300,324Z" fill="#5A3A78" fill-opacity="0.8"/>
-<path class="w3" d="M-500,310 q125,-12 250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 L1700,324 L-500,324Z" fill="#8A4A86" fill-opacity="0.7"/>
-
-<g transform="translate(120,60) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
-<g transform="translate(300,40) scale(0.5)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
-<g transform="translate(480,70) scale(0.6)"><use class="tw c" href="#sp" fill="#F59EBB"/></g>
-<g transform="translate(770,52) scale(0.5)"><use class="tw d" href="#sp" fill="#E9E6EF"/></g>
-<g transform="translate(930,36) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
-<g transform="translate(1090,80) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
-<g transform="translate(210,150) scale(0.5)"><use class="tw d" href="#sp" fill="#F59EBB"/></g>
-<g transform="translate(1010,160) scale(0.5)"><use class="tw c" href="#sp" fill="#E9E6EF"/></g>
-<g transform="translate(300,128)"><g class="pu "><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#F59EBB" transform="rotate(-8)">ドン</text></g></g><g transform="translate(300,128) scale(1,1)" stroke="#F59EBB" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
-<g transform="translate(900,128)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#F59EBB" transform="rotate(8)">ドン</text></g></g><g transform="translate(900,128) scale(-1,1)" stroke="#F59EBB" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
-<g transform="translate(600,0)">
-<path d="M-22,0 C-18,30 -10,46 0,72 C10,46 18,30 22,0" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
-<rect x="-150" y="70" width="300" height="76" rx="14" fill="#2F2A58" stroke="#F59EBB" stroke-width="2.5"/>
-<rect x="-142" y="78" width="284" height="60" rx="9" fill="none" stroke="#F59EBB" stroke-width="1" stroke-opacity=".5"/>
-<circle cx="-128" cy="108" r="3.2" fill="#F59EBB"/><circle cx="128" cy="108" r="3.2" fill="#F59EBB"/>
-<text class="t" x="0" y="121" text-anchor="middle" font-size="36" font-weight="700" fill="#FFF7FA">開かずの間</text>
-<g transform="translate(0,66) scale(.5)"><g class="fl fl2"><use href="#bow"/></g></g>
+<rect width="1200" height="320" fill="url(#sky)"/>
+<rect width="1200" height="320" fill="url(#vig)"/>
+<g transform="translate(70,40) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(180,90) scale(0.5)"><use class="tw b" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(250,30) scale(0.6)"><use class="tw c" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(380,60) scale(0.5)"><use class="tw d" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(450,120) scale(0.4)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(760,50) scale(0.6)"><use class="tw b" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(850,100) scale(0.5)"><use class="tw c" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(960,36) scale(0.8)"><use class="tw d" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(1060,80) scale(0.5)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(1140,40) scale(0.6)"><use class="tw b" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(1120,200) scale(0.5)"><use class="tw c" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(60,230) scale(0.5)"><use class="tw d" href="#sp" fill="#FFF7FA"/></g>
+<ellipse cx="600" cy="250" rx="480" ry="110" fill="url(#glow)" class="pulse"/>
+<g class="dr" opacity="0.5"><use href="#cl" transform="translate(120,110) scale(1.0)" fill="#4B4380"/></g>
+<g class="dr dr2" opacity="0.5"><use href="#cl" transform="translate(880,70) scale(1.1)" fill="#4B4380"/></g>
+<path d="M-20,34 C200,0 380,80 600,44 S1000,0 1220,40" fill="none" stroke="#C9C5D6" stroke-width="1.4" stroke-opacity="0.7"/>
+<path d="M-20,46 C200,12 380,92 600,56 S1000,14 1220,52" fill="none" stroke="#E9E6EF" stroke-width="1" stroke-opacity="0.6"/>
+<path class="sh" d="M-20,34 C200,0 380,80 600,44 S1000,0 1220,40" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<rect x="0" y="252" width="1200" height="68" fill="url(#floor)"/>
+<rect x="0" y="252" width="1200" height="2" fill="#5A5290" fill-opacity=".6"/>
+<path d="M514,254 L686,254 L800,320 L400,320Z" fill="url(#lf)" class="pulse"/>
+<rect x="514" y="250" width="172" height="5" fill="#FFE2A8" class="pulse"/>
+<rect x="506" y="14" width="188" height="238" rx="8" fill="#2B2750" stroke="#3A3560" stroke-width="3"/>
+<rect x="516" y="24" width="168" height="228" rx="4" fill="#3A3566"/>
+<rect x="532" y="140" width="62" height="46" rx="3" fill="none" stroke="#2B2750" stroke-width="2.5"/>
+<rect x="606" y="140" width="62" height="46" rx="3" fill="none" stroke="#2B2750" stroke-width="2.5"/>
+<rect x="532" y="198" width="62" height="44" rx="3" fill="none" stroke="#2B2750" stroke-width="2.5"/>
+<rect x="606" y="198" width="62" height="44" rx="3" fill="none" stroke="#2B2750" stroke-width="2.5"/>
+<circle cx="662" cy="196" r="6" fill="#F59EBB"/>
+<g class="sway">
+<path d="M584,24 L600,40 L616,24" fill="none" stroke="#F59EBB" stroke-width="2.5" stroke-linecap="round"/>
+<g transform="translate(600,40) scale(.3)"><use href="#bow"/></g>
+<rect x="528" y="76" width="144" height="46" rx="7" fill="#2F4A3A" stroke="#8AA896" stroke-width="1.8"/>
+<text class="t" x="600" y="108" text-anchor="middle" font-size="26" font-weight="700" fill="#EEF3EF">開かずの間</text>
 </g>
-<text class="t" x="600" y="220" text-anchor="middle" font-size="34" font-weight="600" fill="#FFF7FA">門不會開，不過 ドンドン 兩聲，我就知道你來過了。</text>
-<text class="t" x="600" y="262" text-anchor="middle" font-size="24" fill="#C9C5D6">The door stays shut. Stomp twice on the floor.</text>
+<g transform="translate(396,232) rotate(-6)">
+<ellipse cx="14" cy="10" rx="56" ry="8" fill="none" stroke="#F59EBB" stroke-width="2" class="knock"/>
+<text class="t thud" x="-22" y="0" font-size="40" font-weight="800" letter-spacing="2" fill="#F59EBB">ドン</text>
+</g>
+<g transform="translate(790,232) rotate(5)">
+<ellipse cx="22" cy="10" rx="56" ry="8" fill="none" stroke="#F59EBB" stroke-width="2" class="knock" style="animation-delay:.5s"/>
+<text class="t thud" x="-10" y="0" font-size="40" font-weight="800" letter-spacing="2" fill="#F59EBB" style="animation-delay:.5s">ドン</text>
+</g>
+<text class="t" x="64" y="124" font-size="42" font-weight="700" fill="#FFFFFF">感謝來訪</text>
+<text class="t" x="64" y="170" font-size="30" fill="#D9D5E6">請輕敲兩下，我會聽見。</text>
+<text class="t" x="1136" y="124" text-anchor="end" font-size="32" font-weight="600" fill="#F59EBB">そんな名前の人知らない！</text>
+<text class="t" x="1136" y="166" text-anchor="end" font-size="24" letter-spacing="4" fill="#C9C5D6">BADWOLF_TW</text>
 </g>
 </svg>
