@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">開かずの間</title>
+<desc id="d">A door plate hanging from a pink ribbon, with floor-knock marks, clouds and waves</desc>
+<style>
+.t{font-family:'Segoe UI',Helvetica,Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC','Noto Sans CJK TC',sans-serif}
+.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.fl2{animation-duration:9s;animation-delay:-3s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
+.tw{animation:tw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.a{animation-delay:-.6s}.b{animation-delay:-1.7s;animation-duration:5.4s}.c{animation-delay:-2.6s;animation-duration:3.6s}.d{animation-delay:-3.4s;animation-duration:6.2s}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.55)}50%{opacity:1;transform:scale(1)}}
+.dr{animation:dr 28s ease-in-out infinite alternate}
+.dr2{animation-duration:36s;animation-delay:-9s}
+@keyframes dr{from{transform:translateX(-30px)}to{transform:translateX(34px)}}
+.sh{stroke-dasharray:60 900;animation:sh 11s linear infinite}
+.sh2{animation-delay:-5s;animation-duration:13s}
+@keyframes sh{from{stroke-dashoffset:60}to{stroke-dashoffset:-900}}
+.w1{animation:w400 19s linear infinite}
+.w2{animation:w300 15s linear infinite reverse}
+.w3{animation:w500 23s linear infinite}
+@keyframes w400{to{transform:translateX(-400px)}}
+@keyframes w300{to{transform:translateX(-300px)}}
+@keyframes w500{to{transform:translateX(-500px)}}
+.ul{stroke-dasharray:1;animation:ul 10s ease-in-out infinite}
+@keyframes ul{0%,62%{stroke-dashoffset:0}80%{stroke-dashoffset:-1}80.1%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
+.pen{animation:pen 6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}
+@keyframes pen{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}}
+.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.pu2{animation-delay:-1.3s}
+@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.sh{display:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1A2E"/><stop offset="0.55" stop-color="#2A2347"/><stop offset="1" stop-color="#4A2F58"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F59EBB" stop-opacity="0.16"/><stop offset="1" stop-color="#F59EBB" stop-opacity="0"/></radialGradient>
+<clipPath id="cp"><rect width="1200" height="320" rx="28"/></clipPath>
+<path id="sp" d="M0,-10 Q1.4,-1.4 10,0 Q1.4,1.4 0,10 Q-1.4,1.4 -10,0 Q-1.4,-1.4 0,-10Z"/>
+<g id="cl"><circle cx="40" cy="44" r="26"/><circle cx="84" cy="28" r="34"/><circle cx="132" cy="40" r="28"/><circle cx="168" cy="48" r="20"/><rect x="14" y="44" width="176" height="26" rx="13"/></g>
+<linearGradient id="rb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9B2CB"/><stop offset="1" stop-color="#E26D97"/></linearGradient>
+<linearGradient id="rk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59EBB"/><stop offset="1" stop-color="#D0588A"/></linearGradient>
+<g id="bow">
+<path d="M-2,6 C-12,28 -26,50 -52,72 L-31,73 L-27,92 C-8,68 4,42 7,12Z" fill="url(#rb)" stroke="#FBD3E0" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".7"/>
+<path d="M2,6 C14,26 30,44 54,60 L36,64 L38,82 C14,64 -2,40 -7,12Z" fill="url(#rb)" stroke="#FBD3E0" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".7"/>
+<path d="M0,2 C-14,-30 -54,-48 -72,-26 C-86,-6 -66,24 -40,26 C-22,27 -8,14 0,2Z" fill="url(#rb)" stroke="#FBD3E0" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".8"/>
+<path d="M0,2 C14,-30 54,-48 72,-26 C86,-6 66,24 40,26 C22,27 8,14 0,2Z" fill="url(#rb)" stroke="#FBD3E0" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".8"/>
+<path d="M-9,3 C-26,-8 -44,-10 -60,-6 M-9,9 C-24,10 -38,16 -48,20 M9,3 C26,-8 44,-10 60,-6 M9,9 C24,10 38,16 48,20" fill="none" stroke="#FBD3E0" stroke-width="1.2" stroke-opacity=".45" stroke-linecap="round"/>
+<path d="M-56,-30 C-44,-36 -30,-30 -24,-22 M56,-30 C44,-36 30,-30 24,-22" fill="none" stroke="#FFE3EC" stroke-width="3" stroke-linecap="round" stroke-opacity=".85"/>
+<ellipse cx="0" cy="6" rx="11" ry="14" fill="url(#rk)" stroke="#FBD3E0" stroke-width="1.4" stroke-opacity=".8"/>
+<path d="M-4,-1 C-1,-3 3,-3 5,0" fill="none" stroke="#FFE3EC" stroke-width="2" stroke-linecap="round" stroke-opacity=".9"/>
+</g>
+</defs>
+<g clip-path="url(#cp)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<ellipse cx="600" cy="130" rx="560" ry="170" fill="url(#gl)"/>
+<g class="dr" opacity="0.55"><use href="#cl" transform="translate(110,150) scale(1.0)" fill="#4B4380"/></g>
+<g class="dr dr2" opacity="0.55"><use href="#cl" transform="translate(900,170) scale(1.1)" fill="#4B4380"/></g>
+<path d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#C9C5D6" stroke-width="1.4" stroke-opacity="0.8"/>
+<path d="M-20,52 C200,14 380,100 600,62 S1000,16 1220,60" fill="none" stroke="#E9E6EF" stroke-width="1" stroke-opacity="0.8"/>
+<path class="sh" d="M-20,40 C200,0 380,90 600,50 S1000,0 1220,48" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<path class="w1" d="M-400,284 q100,-16 200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 t200,0 L1600,324 L-400,324Z" fill="#2F2A58" fill-opacity="0.85"/>
+<path class="w2" d="M-300,296 q75,-14 150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 t150,0 L1500,324 L-300,324Z" fill="#5A3A78" fill-opacity="0.8"/>
+<path class="w3" d="M-500,310 q125,-12 250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 t250,0 L1700,324 L-500,324Z" fill="#8A4A86" fill-opacity="0.7"/>
+
+<g transform="translate(120,60) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(300,40) scale(0.5)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(480,70) scale(0.6)"><use class="tw c" href="#sp" fill="#F59EBB"/></g>
+<g transform="translate(770,52) scale(0.5)"><use class="tw d" href="#sp" fill="#E9E6EF"/></g>
+<g transform="translate(930,36) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(1090,80) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(210,150) scale(0.5)"><use class="tw d" href="#sp" fill="#F59EBB"/></g>
+<g transform="translate(1010,160) scale(0.5)"><use class="tw c" href="#sp" fill="#E9E6EF"/></g>
+<g transform="translate(300,128)"><g class="pu "><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#F59EBB" transform="rotate(-8)">ドン</text></g></g><g transform="translate(300,128) scale(1,1)" stroke="#F59EBB" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<g transform="translate(900,128)"><g class="pu pu2"><text class="t" x="0" y="0" text-anchor="middle" font-size="44" font-weight="800" fill="#F59EBB" transform="rotate(8)">ドン</text></g></g><g transform="translate(900,128) scale(-1,1)" stroke="#F59EBB" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"><path d="M-70,-26 l-14,-8 M-74,-8 l-18,0 M-70,10 l-14,8"/></g>
+<g transform="translate(600,0)">
+<path d="M-22,0 C-18,30 -10,46 0,72 C10,46 18,30 22,0" fill="none" stroke="#E26D97" stroke-width="3" stroke-linecap="round"/>
+<rect x="-150" y="70" width="300" height="76" rx="14" fill="#2F2A58" stroke="#F59EBB" stroke-width="2.5"/>
+<rect x="-142" y="78" width="284" height="60" rx="9" fill="none" stroke="#F59EBB" stroke-width="1" stroke-opacity=".5"/>
+<circle cx="-128" cy="108" r="3.2" fill="#F59EBB"/><circle cx="128" cy="108" r="3.2" fill="#F59EBB"/>
+<text class="t" x="0" y="121" text-anchor="middle" font-size="36" font-weight="700" fill="#FFF7FA">開かずの間</text>
+<g transform="translate(0,66) scale(.5)"><g class="fl fl2"><use href="#bow"/></g></g>
+</g>
+<text class="t" x="600" y="220" text-anchor="middle" font-size="34" font-weight="600" fill="#FFF7FA">門不會開，不過 ドンドン 兩聲，我就知道你來過了。</text>
+<text class="t" x="600" y="262" text-anchor="middle" font-size="24" fill="#C9C5D6">The door stays shut. Stomp twice on the floor.</text>
+</g>
+</svg>

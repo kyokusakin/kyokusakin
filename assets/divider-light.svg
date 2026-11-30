@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="divider">
+<style>
+.t{font-family:'Segoe UI',Helvetica,Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC','Noto Sans CJK TC',sans-serif}
+.fl{animation:fl 7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.fl2{animation-duration:9s;animation-delay:-3s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
+.tw{animation:tw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.a{animation-delay:-.6s}.b{animation-delay:-1.7s;animation-duration:5.4s}.c{animation-delay:-2.6s;animation-duration:3.6s}.d{animation-delay:-3.4s;animation-duration:6.2s}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.55)}50%{opacity:1;transform:scale(1)}}
+.dr{animation:dr 28s ease-in-out infinite alternate}
+.dr2{animation-duration:36s;animation-delay:-9s}
+@keyframes dr{from{transform:translateX(-30px)}to{transform:translateX(34px)}}
+.sh{stroke-dasharray:60 900;animation:sh 11s linear infinite}
+.sh2{animation-delay:-5s;animation-duration:13s}
+@keyframes sh{from{stroke-dashoffset:60}to{stroke-dashoffset:-900}}
+.w1{animation:w400 19s linear infinite}
+.w2{animation:w300 15s linear infinite reverse}
+.w3{animation:w500 23s linear infinite}
+@keyframes w400{to{transform:translateX(-400px)}}
+@keyframes w300{to{transform:translateX(-300px)}}
+@keyframes w500{to{transform:translateX(-500px)}}
+.ul{stroke-dasharray:1;animation:ul 10s ease-in-out infinite}
+@keyframes ul{0%,62%{stroke-dashoffset:0}80%{stroke-dashoffset:-1}80.1%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
+.pen{animation:pen 6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}
+@keyframes pen{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}}
+.pu{animation:pu 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.pu2{animation-delay:-1.3s}
+@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.14);opacity:.85}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.sh{display:none}}
+.sh{stroke-dasharray:50 700}</style>
+<defs>
+<path id="sp" d="M0,-10 Q1.4,-1.4 10,0 Q1.4,1.4 0,10 Q-1.4,1.4 -10,0 Q-1.4,-1.4 0,-10Z"/>
+<linearGradient id="rb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9B2CB"/><stop offset="1" stop-color="#E26D97"/></linearGradient>
+<linearGradient id="rk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EE82A8"/><stop offset="1" stop-color="#C94F7D"/></linearGradient>
+<g id="bow">
+<path d="M-2,6 C-12,28 -26,50 -52,72 L-31,73 L-27,92 C-8,68 4,42 7,12Z" fill="url(#rb)" stroke="#B8436F" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".7"/>
+<path d="M2,6 C14,26 30,44 54,60 L36,64 L38,82 C14,64 -2,40 -7,12Z" fill="url(#rb)" stroke="#B8436F" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".7"/>
+<path d="M0,2 C-14,-30 -54,-48 -72,-26 C-86,-6 -66,24 -40,26 C-22,27 -8,14 0,2Z" fill="url(#rb)" stroke="#B8436F" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".8"/>
+<path d="M0,2 C14,-30 54,-48 72,-26 C86,-6 66,24 40,26 C22,27 8,14 0,2Z" fill="url(#rb)" stroke="#B8436F" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".8"/>
+<path d="M-9,3 C-26,-8 -44,-10 -60,-6 M-9,9 C-24,10 -38,16 -48,20 M9,3 C26,-8 44,-10 60,-6 M9,9 C24,10 38,16 48,20" fill="none" stroke="#B8436F" stroke-width="1.2" stroke-opacity=".45" stroke-linecap="round"/>
+<path d="M-56,-30 C-44,-36 -30,-30 -24,-22 M56,-30 C44,-36 30,-30 24,-22" fill="none" stroke="#FFE3EC" stroke-width="3" stroke-linecap="round" stroke-opacity=".85"/>
+<ellipse cx="0" cy="6" rx="11" ry="14" fill="url(#rk)" stroke="#B8436F" stroke-width="1.4" stroke-opacity=".8"/>
+<path d="M-4,-1 C-1,-3 3,-3 5,0" fill="none" stroke="#FFE3EC" stroke-width="2" stroke-linecap="round" stroke-opacity=".9"/>
+</g>
+<linearGradient id="fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9A3BD" stop-opacity="0"/><stop offset=".5" stop-color="#A9A3BD" stop-opacity=".95"/><stop offset="1" stop-color="#A9A3BD"/></linearGradient>
+<linearGradient id="fr" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#A9A3BD" stop-opacity="0"/><stop offset=".5" stop-color="#A9A3BD" stop-opacity=".95"/><stop offset="1" stop-color="#A9A3BD"/></linearGradient>
+</defs>
+<path d="M60,36 C180,6 260,66 380,36 S520,24 548,36" fill="none" stroke="url(#fl)" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M120,42 C220,18 300,62 400,42 S510,34 546,40" fill="none" stroke="url(#fl)" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M1140,36 C1020,6 940,66 820,36 S680,24 652,36" fill="none" stroke="url(#fr)" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1080,42 C980,18 900,62 800,42 S690,34 654,40" fill="none" stroke="url(#fr)" stroke-width="1.1" stroke-linecap="round"/>
+<path class="sh" d="M60,36 C180,6 260,66 380,36 S520,24 548,36" fill="none" stroke="#E26D97" stroke-width="2.6" stroke-linecap="round" stroke-opacity=".8"/>
+<path class="sh sh2" d="M1140,36 C1020,6 940,66 820,36 S680,24 652,36" fill="none" stroke="#E26D97" stroke-width="2.6" stroke-linecap="round" stroke-opacity=".8"/>
+<circle cx="556" cy="36" r="3" fill="#E26D97"/><circle cx="644" cy="36" r="3" fill="#E26D97"/>
+<g transform="translate(470,22) scale(0.7)"><use class="tw a" href="#sp" fill="#E26D97"/></g>
+<g transform="translate(730,50) scale(0.6)"><use class="tw b" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(350,48) scale(0.5)"><use class="tw c" href="#sp" fill="#A9A3BD"/></g>
+<g transform="translate(860,22) scale(0.55)"><use class="tw d" href="#sp" fill="#F59EBB"/></g>
+<g transform="translate(230,30) scale(0.45)"><use class="tw b" href="#sp" fill="#E26D97"/></g>
+<g transform="translate(980,44) scale(0.5)"><use class="tw a" href="#sp" fill="#8DB7EA"/></g>
+<g transform="translate(600,30) scale(.42)"><g class="fl"><use href="#bow"/></g></g>
+</svg>
