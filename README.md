@@ -27,13 +27,7 @@
 
 <h3>關於 · About</h3>
 
-這裡是 **Badwolf_TW** 的 GitHub 小房間。
-
-GitHub 帳號 `kyokusakin`，X 帳號 [@Badwolf_TW](https://x.com/Badwolf_TW)。
-
 常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
-
-頁面的主題是和泉紗霧（Izumi Sagiri）：銀白長髮、粉紅蝴蝶結、藍色眼眸，與綠色連帽外套的配色，加上那扇「開かずの間」，以及用來聯絡的 ドンドン。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
