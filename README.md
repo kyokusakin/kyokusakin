@@ -23,9 +23,15 @@
 
 <h3>關於 · About</h3>
 
-這裡是 **Badwolf_TW** 的 GitHub 小房間。<br>GitHub 帳號 `kyokusakin`，X 帳號 [@Badwolf_TW](https://x.com/Badwolf_TW)。<br>常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
+這裡是 **Badwolf_TW** 的 GitHub 小房間。
 
-頁面的主題是和泉紗霧（Izumi Sagiri）：<br>銀白長髮、粉紅蝴蝶結、藍色眼眸，<br>與深綠連帽外套的配色，<br>加上那扇「開かずの間」，以及用來聯絡的 ドンドン。<br>整頁沒有任何角色圖像，只用顏色與小物件來呈現。
+GitHub 帳號 `kyokusakin`，X 帳號 [@Badwolf_TW](https://x.com/Badwolf_TW)。
+
+常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
+
+頁面的主題是和泉紗霧（Izumi Sagiri）：銀白長髮、粉紅蝴蝶結、藍色眼眸，與深綠連帽外套的配色，加上那扇「開かずの間」，以及用來聯絡的 ドンドン。
+
+整頁沒有任何角色圖像，只用顏色與小物件來呈現。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -36,9 +42,9 @@
 <h3>技術棧 · Tech Stack</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=dark&perline=8">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=8">
-  <img src="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=8" alt="Rust, Python, JavaScript, Kotlin, Java, C#, Lua, Shell" width="440">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=dark&perline=4">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=4">
+  <img src="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=4" alt="Rust, Python, JavaScript, Kotlin, Java, C#, Lua, Shell" width="300">
 </picture>
 
 <br>
@@ -73,7 +79,8 @@
 </picture>
 </a>
 
-其他公開專案：<a href="https://github.com/kyokusakin/NVL-project1">NVL-project1</a>（C#）<br>
+其他公開專案：<a href="https://github.com/kyokusakin/NVL-project1">NVL-project1</a>（C#）
+
 Fork（非本人作品）：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="https://github.com/kyokusakin/OpenWrt-K">OpenWrt-K</a>、<a href="https://github.com/kyokusakin/Aimer_WT">Aimer_WT</a>、<a href="https://github.com/kyokusakin/wplacer">wplacer</a>
 
 <picture>
