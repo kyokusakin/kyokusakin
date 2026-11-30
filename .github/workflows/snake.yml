@@ -15,14 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # Dot colors run from zero contributions to the highest level (exactly five values).
+      - uses: actions/checkout@v7
+
       - name: generate snake svg
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?color_snake=#5b8fd6&color_dots=#f4eff6,#fbd3e0,#f59ebb,#e26d97,#b8436f
-            dist/snake-dark.svg?palette=github-dark&color_snake=#e9e6ef&color_dots=#24213a,#5a3d5c,#9b4f78,#e26d97,#f7b2cb
+        run: python3 .github/scripts/growing_snake.py "$OWNER" dist
+        env:
+          OWNER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: push snake svg to the output branch
         uses: crazy-max/ghaction-github-pages@v5
