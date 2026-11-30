@@ -23,8 +23,6 @@
 @keyframes w400{to{transform:translateX(-400px)}}
 @keyframes w300{to{transform:translateX(-300px)}}
 @keyframes w500{to{transform:translateX(-500px)}}
-.st{transform-box:fill-box;transform-origin:center;animation:st 8s ease-out infinite}
-@keyframes st{0%,8%{opacity:0;transform:scale(1.6)}12%{opacity:1;transform:scale(.94)}15%,88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.sh{display:none}}
 </style>
 <defs>
@@ -77,12 +75,8 @@
 <circle cx="-128" cy="115" r="3.2" fill="#E26D97"/><circle cx="128" cy="115" r="3.2" fill="#E26D97"/>
 <text class="t" x="0" y="127" text-anchor="middle" font-size="38" font-weight="700" fill="#24213A">開かずの間</text>
 </g>
-<text class="t" x="600" y="198" text-anchor="middle" font-size="34" font-weight="600" fill="#24213A">門不會開，不過 ドンドン 兩聲，我就知道你來過了。</text>
+<text class="t" x="600" y="198" text-anchor="middle" font-size="34" font-weight="600" fill="#24213A">請輕敲兩下，我會聽見。</text>
 <rect x="100" y="214" width="1000" height="66" rx="16" fill="#2F4A3A" stroke="#1F3328" stroke-width="2"/>
-<text class="t" x="600" y="257" text-anchor="middle" font-size="28" fill="#E9E6EF">Thanks for visiting  ·  @Badwolf_TW</text>
-<g transform="translate(1000,247) rotate(-6)"><g class="st">
-<rect x="-86" y="-24" width="172" height="48" rx="10" fill="none" stroke="#F59EBB" stroke-width="3"/>
-<text class="t" x="0" y="10" text-anchor="middle" font-size="29" font-weight="800" letter-spacing="2" fill="#F59EBB">ドンドン</text>
-</g></g>
+<text class="t" x="600" y="257" text-anchor="middle" font-size="28" fill="#E9E6EF">感謝來訪  ·  Thanks for visiting  ·  @Badwolf_TW</text>
 </g>
 </svg>

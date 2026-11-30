@@ -59,7 +59,7 @@
 <rect width="1200" height="320" fill="url(#sky)"/>
 <rect width="1200" height="320" fill="url(#vig)"/>
 <g transform="translate(70,40) scale(0.8)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
-<g transform="translate(180,90) scale(0.5)"><use class="tw b" href="#sp" fill="#FFF7FA"/></g>
+<g transform="translate(330,100) scale(0.5)"><use class="tw b" href="#sp" fill="#FFF7FA"/></g>
 <g transform="translate(250,30) scale(0.6)"><use class="tw c" href="#sp" fill="#FFF7FA"/></g>
 <g transform="translate(380,60) scale(0.5)"><use class="tw d" href="#sp" fill="#FFF7FA"/></g>
 <g transform="translate(450,120) scale(0.4)"><use class="tw a" href="#sp" fill="#FFF7FA"/></g>
@@ -103,7 +103,7 @@
 </g>
 <text class="t" x="64" y="124" font-size="42" font-weight="700" fill="#FFFFFF">感謝來訪</text>
 <text class="t" x="64" y="170" font-size="30" fill="#D9D5E6">請輕敲兩下，我會聽見。</text>
-<text class="t" x="1136" y="124" text-anchor="end" font-size="32" font-weight="600" fill="#F59EBB">そんな名前の人知らない！</text>
-<text class="t" x="1136" y="166" text-anchor="end" font-size="24" letter-spacing="4" fill="#C9C5D6">BADWOLF_TW</text>
+<text class="t" x="1136" y="124" text-anchor="end" font-size="34" font-weight="600" fill="#F59EBB">Thanks for visiting</text>
+<text class="t" x="1136" y="166" text-anchor="end" font-size="24" letter-spacing="1" fill="#C9C5D6">@Badwolf_TW</text>
 </g>
 </svg>
