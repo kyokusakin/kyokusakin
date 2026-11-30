@@ -101,11 +101,10 @@
 <g transform="translate(112,92) scale(1.1)"><g class="fl"><use href="#bow"/></g></g>
 <g transform="translate(1088,92) scale(-1.1,1.1)"><g class="fl fl2"><use href="#bow"/></g></g>
 <g transform="translate(222,372) scale(.5)"><g class="fl fl2"><use href="#bow"/></g></g>
-<text class="t" x="600" y="146" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="5" fill="#9F3359">IZUMI SAGIRI  ·  和泉紗霧</text>
-<text class="t" x="600" y="236" text-anchor="middle" font-size="98" font-weight="800" letter-spacing="1" fill="#24213A">Badwolf_TW</text>
-<path class="ul" pathLength="1" d="M440,274 q18,-11 36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0" fill="none" stroke="#E26D97" stroke-width="4" stroke-linecap="round"/>
-<g transform="translate(768,276)"><g class="pen"><g transform="rotate(-9)"><path d="M0,0 L24,-5 L24,5Z" fill="#24213A"/><rect x="24" y="-5.5" width="20" height="11" fill="#A9A3BD"/><rect x="44" y="-6" width="86" height="12" rx="6" fill="url(#pb)" stroke="#A9A3BD" stroke-width="1.2"/><rect x="56" y="-6" width="8" height="12" fill="#E26D97"/><circle cx="130" cy="0" r="4" fill="#E26D97"/></g></g></g>
-<text class="t" x="600" y="332" text-anchor="middle" font-size="40" font-weight="700" fill="#9F3359">「そんな名前の人知らない！」</text>
+<text class="t" x="600" y="172" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="5" fill="#9F3359">IZUMI SAGIRI  ·  和泉紗霧</text>
+<text class="t" x="600" y="262" text-anchor="middle" font-size="98" font-weight="800" letter-spacing="1" fill="#24213A">Badwolf_TW</text>
+<path class="ul" pathLength="1" d="M440,300 q18,-11 36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0" fill="none" stroke="#E26D97" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(768,302)"><g class="pen"><g transform="rotate(-9)"><path d="M0,0 L24,-5 L24,5Z" fill="#24213A"/><rect x="24" y="-5.5" width="20" height="11" fill="#A9A3BD"/><rect x="44" y="-6" width="86" height="12" rx="6" fill="url(#pb)" stroke="#A9A3BD" stroke-width="1.2"/><rect x="56" y="-6" width="8" height="12" fill="#E26D97"/><circle cx="130" cy="0" r="4" fill="#E26D97"/></g></g></g>
 <g transform="translate(914,276)">
 <rect x="2" y="4" width="170" height="72" rx="12" fill="#A9A3BD" opacity=".28"/>
 <rect width="170" height="72" rx="12" fill="#FFF7FA" stroke="#E26D97" stroke-width="2"/>
