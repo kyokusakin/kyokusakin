@@ -106,8 +106,6 @@ Fork：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="http
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
 
-<h3>貪吃蛇 · Contribution Snake</h3>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/snake-light.svg">

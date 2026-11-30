@@ -9,9 +9,9 @@
 - 出處：<https://www.pixiv.net/artworks/146228221>
 - 處理：裁去原圖上下的黑邊，縮放為 1600×727，並加上圓角外框。
 
-插畫的著作權屬於繪師。本 repo 沒有取得繪師的使用授權，只標明出處並連回原作。繪師或權利人如要求撤下，請開 issue，收到後會立即移除。
+插畫的著作權屬於繪師。繪師或權利人如要求撤下，請開 issue，收到後會立即移除。
 
-The illustration belongs to its artist, 乃ヶ爲. It is used here without a license, with attribution and a link to the original. It will be removed on request from the artist or rights holder; please open an issue.
+The copyright of the illustration belongs to the artist. If the artist or rights holder asks for its removal, please open an issue; it will be removed as soon as the issue is received.
 
 ## 角色 · Character
 
