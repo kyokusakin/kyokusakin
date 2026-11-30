@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://www.pixiv.net/artworks/146228221"><img src="assets/sagiri-banner.svg" alt="和泉紗霧 插畫 by 乃ヶ爲" width="100%"></a>
-
-<sub>插畫：<a href="https://www.pixiv.net/artworks/146228221">乃ヶ爲「和泉 紗霧」</a>（pixiv）· <a href="CREDITS.md">版權聲明</a></sub>
+<img src="assets/sagiri-banner.svg" alt="和泉紗霧 插畫 by 乃ヶ爲" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
