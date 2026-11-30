@@ -25,7 +25,7 @@
 
 <h3>關於 · About</h3>
 
-常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
+常用語言：Rust、Python、JavaScript、C#、Shell。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -73,9 +73,7 @@
 </picture>
 </a>
 
-其他公開專案：<a href="https://github.com/kyokusakin/NVL-project1">NVL-project1</a>（C#）
-
-Fork（非本人作品）：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="https://github.com/kyokusakin/OpenWrt-K">OpenWrt-K</a>、<a href="https://github.com/kyokusakin/Aimer_WT">Aimer_WT</a>、<a href="https://github.com/kyokusakin/wplacer">wplacer</a>
+Fork：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="https://github.com/kyokusakin/OpenWrt-K">OpenWrt-K</a>、<a href="https://github.com/kyokusakin/Aimer_WT">Aimer_WT</a>、<a href="https://github.com/kyokusakin/wplacer">wplacer</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -121,7 +119,5 @@ Fork（非本人作品）：<a href="https://github.com/kyokusakin/Serein">Serei
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
   <img src="assets/footer-light.svg" alt="開かずの間" width="100%">
 </picture>
-
-<sub>角色與插畫的著作權屬於各自的權利人，詳見 <a href="CREDITS.md">CREDITS.md</a>。</sub>
 
 </div>
