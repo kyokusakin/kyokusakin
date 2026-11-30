@@ -25,7 +25,7 @@
 
 這裡是 **Badwolf_TW** 的 GitHub 小房間。<br>GitHub 帳號 `kyokusakin`，X 帳號 [@Badwolf_TW](https://x.com/Badwolf_TW)。<br>常用語言：Rust、Python、JavaScript、Kotlin、Java、C#、Lua、Shell。
 
-頁面的主題是和泉紗霧（Izumi Sagiri）：<br>銀白長髮、粉紅蝴蝶結、藍色眼眸與深綠連帽外套的配色，<br>加上那扇「開かずの間」，以及用來聯絡的 ドンドン。<br>整頁沒有任何角色圖像，只用顏色與小物件來呈現。
+頁面的主題是和泉紗霧（Izumi Sagiri）：<br>銀白長髮、粉紅蝴蝶結、藍色眼眸，<br>與深綠連帽外套的配色，<br>加上那扇「開かずの間」，以及用來聯絡的 ドンドン。<br>整頁沒有任何角色圖像，只用顏色與小物件來呈現。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -40,6 +40,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=8">
   <img src="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=8" alt="Rust, Python, JavaScript, Kotlin, Java, C#, Lua, Shell" width="440">
 </picture>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">

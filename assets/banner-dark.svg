@@ -116,6 +116,6 @@
 <path class="ul" pathLength="1" d="M440,254 q18,-11 36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0 t36,0" fill="none" stroke="#F59EBB" stroke-width="4" stroke-linecap="round"/>
 <g transform="translate(768,256)"><g class="pen"><g transform="rotate(-9)"><path d="M0,0 L24,-5 L24,5Z" fill="#FFF7FA"/><rect x="24" y="-5.5" width="20" height="11" fill="#6D6790"/><rect x="44" y="-6" width="86" height="12" rx="6" fill="url(#pb)" stroke="#6D6790" stroke-width="1.2"/><rect x="56" y="-6" width="8" height="12" fill="#F59EBB"/><circle cx="130" cy="0" r="4" fill="#F59EBB"/></g></g></g>
 <text class="t" x="600" y="312" text-anchor="middle" font-size="40" font-weight="700" fill="#F59EBB">「そんな名前の人知らない！」</text>
-<text class="t" x="600" y="354" text-anchor="middle" font-size="32" fill="#C9C5D6">Badwolf_TW 的 GitHub 小房間 · come on in</text>
+<text class="t" x="600" y="354" text-anchor="middle" font-size="32" fill="#C9C5D6">Badwolf_TW 的 GitHub 小房間</text>
 </g>
 </svg>
