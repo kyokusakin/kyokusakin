@@ -12,9 +12,9 @@
 <a href="https://x.com/Badwolf_TW"><img src="https://img.shields.io/badge/X-%40Badwolf__TW-E26D97?style=flat-square&labelColor=24213A&logo=x&logoColor=white" alt="X: @Badwolf_TW"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=F59EBB&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20Kotlin%20%C2%B7%20C%23%20%C2%B7%20Lua">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=B8436F&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20Kotlin%20%C2%B7%20C%23%20%C2%B7%20Lua">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=B8436F&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20Kotlin%20%C2%B7%20C%23%20%C2%B7%20Lua" alt="「そんな名前の人知らない！」">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=F59EBB&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20C%23">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=B8436F&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20C%23">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=24&duration=3400&pause=1400&color=B8436F&center=true&vCenter=true&width=560&height=48&lines=Badwolf_TW%EF%BC%9F%20%E3%81%9D%E3%82%93%E3%81%AA%E5%90%8D%E5%89%8D%E3%81%AE%E4%BA%BA%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%EF%BC%81;%E7%B4%97%E9%9C%A7%E2%94%80%E2%94%80%E4%BF%BA%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%80%82;Rust%20%C2%B7%20Python%20%C2%B7%20C%23" alt="「そんな名前の人知らない！」">
 </picture>
 
 <picture>
@@ -36,9 +36,9 @@
 <h3>技術棧 · Tech Stack</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=dark&perline=4">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=4">
-  <img src="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ckotlin%2Cjava%2Ccs%2Clua%2Cbash&theme=light&perline=4" alt="Rust, Python, JavaScript, Kotlin, Java, C#, Lua, Shell" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ccs%2Cbash&theme=dark&perline=5">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ccs%2Cbash&theme=light&perline=5">
+  <img src="https://skillicons.dev/icons?i=rust%2Cpy%2Cjs%2Ccs%2Cbash&theme=light&perline=5" alt="Rust, Python, JavaScript, C#, Shell" width="375">
 </picture>
 
 <br>
