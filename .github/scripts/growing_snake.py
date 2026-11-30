@@ -194,6 +194,35 @@ def render(grid: Grid, run: Run, theme: Theme) -> str:
                 f'y="{row * CELL + (CELL - DOT) // 2}" width="{DOT}" height="{DOT}" rx="2"/>'
             )
 
+    # The progress bar fills left to right in eating order, one equal slice per eaten
+    # day in that day's level color; consecutive days of the same level share a block.
+    blocks: list[tuple[int, list[int]]] = []
+    for cell, eaten_at in sorted(run.eaten.items(), key=lambda item: item[1]):
+        level = grid[cell[0]][cell[1]] or 0
+        if blocks and blocks[-1][0] == level:
+            blocks[-1][1].append(eaten_at)
+        else:
+            blocks.append((level, [eaten_at]))
+    bar = []
+    if blocks:
+        unit = len(grid) * CELL / len(run.eaten)
+        filled = 0
+        css.append(f".u{{transform:scale(0,1);animation:none {duration}ms step-end infinite}}")
+        for i, (level, times) in enumerate(blocks):
+            x = fmt(filled * unit)
+            stops = "".join(
+                f"{pct(t)}{{transform:scale({fmt((n + 1) / len(times))},1)}}" for n, t in enumerate(times)
+            )
+            css.append(
+                f"@keyframes u{i}{{0%{{transform:scale(0,1)}}{stops}100%{{transform:scale(1,1)}}}}"
+                f".u{i}{{fill:var(--c{level});transform-origin:{x}px 0;animation-name:u{i}}}"
+            )
+            bar.append(
+                f'<rect class="u u{i}" x="{x}" y="{(ROWS + 2) * CELL}" '
+                f'width="{fmt(len(times) * unit + 0.6)}" height="{DOT}"/>'
+            )
+            filled += len(times)
+
     segments = []
     for k in reversed(range(run.length)):
         delay = k * STEP_MS - duration if k else 0
@@ -214,11 +243,11 @@ def render(grid: Grid, run: Run, theme: Theme) -> str:
 
     css.append("@media (prefers-reduced-motion:reduce){*{animation:none!important}.s{display:none}}")
     width = (len(grid) + 2) * CELL
-    height = (ROWS + 2) * CELL
+    height = (ROWS + 5) * CELL
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-CELL} {-CELL} {width} {height}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-CELL} {-2 * CELL} {width} {height}" '
         f'width="{width}" height="{height}"><style>{"".join(css)}</style>'
-        f'{"".join(dots)}{"".join(segments)}</svg>'
+        f'{"".join(dots)}{"".join(bar)}{"".join(segments)}</svg>'
     )
 
 
