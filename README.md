@@ -72,6 +72,13 @@
   <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bilibili-source-light.svg" alt="bilibili-source">
 </picture>
 </a>
+<a href="https://github.com/bokucho-developer-team/bokucho">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bokucho-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bokucho-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bokucho-light.svg" alt="bokucho">
+</picture>
+</a>
 
 Fork：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="https://github.com/kyokusakin/OpenWrt-K">OpenWrt-K</a>、<a href="https://github.com/kyokusakin/Aimer_WT">Aimer_WT</a>、<a href="https://github.com/kyokusakin/wplacer">wplacer</a>
 

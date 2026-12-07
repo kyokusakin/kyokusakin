@@ -132,6 +132,24 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: bokucho pin (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bokucho-developer-team&repo=bokucho&${{ env.CARD_DARK }}&description_lines_count=2
+          path: dist/pin-bokucho-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: bokucho pin (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bokucho-developer-team&repo=bokucho&${{ env.CARD_LIGHT }}&description_lines_count=2
+          path: dist/pin-bokucho-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: push images to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
