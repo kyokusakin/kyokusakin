@@ -53,23 +53,23 @@
 
 <a href="https://github.com/kyokusakin/Betterpowers">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=Betterpowers&bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14&description_lines_count=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=Betterpowers&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=Betterpowers&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2" alt="Betterpowers">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-Betterpowers-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-Betterpowers-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-Betterpowers-light.svg" alt="Betterpowers">
 </picture>
 </a>
 <a href="https://github.com/kyokusakin/badwolf-cogs">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=badwolf-cogs&bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14&description_lines_count=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=badwolf-cogs&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=badwolf-cogs&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2" alt="badwolf-cogs">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-badwolf-cogs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-badwolf-cogs-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-badwolf-cogs-light.svg" alt="badwolf-cogs">
 </picture>
 </a>
 <a href="https://github.com/kyokusakin/bilibili-source">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=bilibili-source&bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14&description_lines_count=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=bilibili-source&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kyokusakin&repo=bilibili-source&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&description_lines_count=2" alt="bilibili-source">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bilibili-source-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bilibili-source-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/pin-bilibili-source-light.svg" alt="bilibili-source">
 </picture>
 </a>
 
@@ -84,20 +84,20 @@ Fork：<a href="https://github.com/kyokusakin/Serein">Serein</a>、<a href="http
 <h3>統計 · Stats</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kyokusakin&bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14&show_icons=true&hide_title=false">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kyokusakin&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&show_icons=true&hide_title=false">
-  <img src="https://github-readme-stats.vercel.app/api?username=kyokusakin&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&show_icons=true&hide_title=false" alt="GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/stats-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/stats-light.svg" alt="GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kyokusakin&bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14&layout=compact&langs_count=8">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kyokusakin&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&layout=compact&langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyokusakin&bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14&layout=compact&langs_count=8" alt="Top languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/top-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/top-langs-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/top-langs-light.svg" alt="Top languages">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kyokusakin&background=24213A&ring=F59EBB&fire=F59EBB&currStreakLabel=F59EBB&sideLabels=E9E6EF&currStreakNum=F59EBB&sideNums=E9E6EF&dates=C9C5D6&stroke=3A3560&border=3A3560&border_radius=14">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=kyokusakin&background=FFF7FA&ring=E26D97&fire=F59EBB&currStreakLabel=B8436F&sideLabels=4A3F63&currStreakNum=B8436F&sideNums=4A3F63&dates=7A6E92&stroke=F3C7D6&border=F3C7D6&border_radius=14">
-  <img src="https://streak-stats.demolab.com/?user=kyokusakin&background=FFF7FA&ring=E26D97&fire=F59EBB&currStreakLabel=B8436F&sideLabels=4A3F63&currStreakNum=B8436F&sideNums=4A3F63&dates=7A6E92&stroke=F3C7D6&border=F3C7D6&border_radius=14" alt="GitHub streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/streak-light.svg">
+  <img src="https://raw.githubusercontent.com/kyokusakin/kyokusakin/output/streak-light.svg" alt="GitHub streak">
 </picture>
 
 <picture>

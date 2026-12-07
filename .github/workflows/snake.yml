@@ -1,4 +1,4 @@
-name: generate snake
+name: generate profile images
 
 on:
   schedule:
@@ -13,7 +13,12 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
+    env:
+      CARD_DARK: bg_color=24213A&title_color=F59EBB&text_color=E9E6EF&icon_color=8DB7EA&border_color=3A3560&ring_color=F59EBB&border_radius=14
+      CARD_LIGHT: bg_color=FFF7FA&title_color=B8436F&text_color=4A3F63&icon_color=E26D97&border_color=F3C7D6&ring_color=E26D97&border_radius=14
+      STREAK_DARK: background=24213A&ring=F59EBB&fire=F59EBB&currStreakLabel=F59EBB&sideLabels=E9E6EF&currStreakNum=F59EBB&sideNums=E9E6EF&dates=C9C5D6&stroke=3A3560&border=3A3560&border_radius=14
+      STREAK_LIGHT: background=FFF7FA&ring=E26D97&fire=F59EBB&currStreakLabel=B8436F&sideLabels=4A3F63&currStreakNum=B8436F&sideNums=4A3F63&dates=7A6E92&stroke=F3C7D6&border=F3C7D6&border_radius=14
     steps:
       - uses: actions/checkout@v7
 
@@ -23,7 +28,111 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: push snake svg to the output branch
+      - name: stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&${{ env.CARD_DARK }}&show_icons=true
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&${{ env.CARD_LIGHT }}&show_icons=true
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.CARD_DARK }}&layout=compact&langs_count=8
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.CARD_LIGHT }}&layout=compact&langs_count=8
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK_DARK }}
+          path: dist/streak-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK_LIGHT }}
+          path: dist/streak-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Betterpowers pin (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Betterpowers&${{ env.CARD_DARK }}&description_lines_count=2
+          path: dist/pin-Betterpowers-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Betterpowers pin (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Betterpowers&${{ env.CARD_LIGHT }}&description_lines_count=2
+          path: dist/pin-Betterpowers-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: badwolf-cogs pin (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=badwolf-cogs&${{ env.CARD_DARK }}&description_lines_count=2
+          path: dist/pin-badwolf-cogs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: badwolf-cogs pin (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=badwolf-cogs&${{ env.CARD_LIGHT }}&description_lines_count=2
+          path: dist/pin-badwolf-cogs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: bilibili-source pin (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=bilibili-source&${{ env.CARD_DARK }}&description_lines_count=2
+          path: dist/pin-bilibili-source-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: bilibili-source pin (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=bilibili-source&${{ env.CARD_LIGHT }}&description_lines_count=2
+          path: dist/pin-bilibili-source-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: push images to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
